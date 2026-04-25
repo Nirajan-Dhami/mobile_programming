@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Mark Sheet</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h2>Student Mark Sheet</h2>
+    <form id="markForm">
+      <label>Tech 110: <input type="number" class="mark" min="0" max="100"></label>
+      <label>CLD 230: <input type="number" class="mark" min="0" max="100"></label>
+      <label>COM 101: <input type="number" class="mark" min="0" max="100"></label>
+      <label>COM 102: <input type="number" class="mark" min="0" max="100"></label>
+      <label>TECH 330: <input type="number" class="mark" min="0" max="100"></label>
+      <label>TECH 320: <input type="number" class="mark" min="0" max="100"></label>
+      <label>PRG 400: <input type="number" class="mark" min="0" max="100"></label>
+      <label>COM 206: <input type="number" class="mark" min="0" max="100"></label>
+      <button type="button" onclick="calculate()">Submit</button>
+    </form>
+    <div id="result"></div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
